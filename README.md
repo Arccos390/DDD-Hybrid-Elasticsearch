@@ -1,0 +1,1 @@
+# DDD-Hybrid-Elasticsearch
